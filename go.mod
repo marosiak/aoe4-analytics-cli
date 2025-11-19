@@ -1,4 +1,4 @@
-module aoe4-analytics
+module github.com/marosiak/aoe4-analytics-cli
 
 go 1.24
 

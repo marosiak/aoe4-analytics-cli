@@ -1,9 +1,9 @@
 package main
 
 import (
-	"aoe4-analytics/lib/aoe4world"
 	"flag"
 	"fmt"
+	"github.com/marosiak/aoe4-analytics-cli/lib/aoe4world"
 )
 
 type winnerPlayerName string
